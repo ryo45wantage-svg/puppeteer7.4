@@ -1,9 +1,7 @@
 module.exports = {
   launch: {
-    headless: false,
+    headless: false, =
     defaultViewport: null,
     args: ["--start-maximized"],
-    executablePath:
-      "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
   },
 };
