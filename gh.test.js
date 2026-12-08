@@ -3,7 +3,6 @@ const puppeteer = require("puppeteer");
 let browser;
 let page;
 
-// Глобальные хуки (срабатывают для ВСЕХ describe ниже)
 beforeAll(async () => {
   browser = await puppeteer.launch();
 });
@@ -20,11 +19,7 @@ afterEach(async () => {
   await page.close();
 });
 
-// ==========================================
-// ТЕСТЫ ДЛЯ СТРАНИЦЫ TEAM
-// ==========================================
 describe("Github page tests", () => {
-  // Здесь оставляем только переход на конкретную страницу
   beforeEach(async () => {
     await page.goto("https://github.com/team");
   }, 15000);
@@ -55,9 +50,6 @@ describe("Github page tests", () => {
   }, 20000);
 });
 
-// ==========================================
-// ТЕСТЫ ДЛЯ СТРАНИЦЫ PRICING
-// ==========================================
 describe("Github pricing page", () => {
   beforeEach(async () => {
     await page.goto("https://github.com/pricing");
@@ -70,9 +62,6 @@ describe("Github pricing page", () => {
   }, 15000);
 });
 
-// ==========================================
-// ТЕСТЫ ДЛЯ СТРАНИЦЫ FEATURES
-// ==========================================
 describe("Github features page", () => {
   beforeEach(async () => {
     await page.goto("https://github.com/features");
@@ -85,9 +74,6 @@ describe("Github features page", () => {
   }, 15000);
 });
 
-// ==========================================
-// ТЕСТЫ ДЛЯ СТРАНИЦЫ LOGIN
-// ==========================================
 describe("Github sign in page", () => {
   beforeEach(async () => {
     await page.goto("https://github.com/login");
